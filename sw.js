@@ -1,4 +1,4 @@
-const CACHE='pool-club-v59-shell-1';
+const CACHE='pool-club-v79-2-shell-1';
 const BASE=new URL('./',self.location.href);
 const STATIC=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png'].map(p=>new URL(p,BASE).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(STATIC))));
