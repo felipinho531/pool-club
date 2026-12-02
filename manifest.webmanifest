@@ -1,13 +1,9 @@
 {
-  "id": "./",
-  "name": "Pool Club – Sinuca 8 Ball",
-  "short_name": "Pool Club",
-  "description": "Sinuca 8 Ball, desafios, torneios e partidas online.",
-  "lang": "pt-BR",
+  "name": "Pool Vortex",
+  "short_name": "Pool Vortex",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#101b2d",
   "theme_color": "#101b2d",
   "icons": [
@@ -22,12 +18,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "icon-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
